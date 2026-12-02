@@ -1,9 +1,10 @@
 #include <iostream>
+using namespace std;
 
 int main() {
     long long n;
 
-    if (std::cin >> n) {
+    if (cin >> n) {
         long long totalSum = 0;
         for (long long i = 1; i <= n; ++i) {
             totalSum += i;
@@ -24,9 +25,9 @@ int main() {
             }
         }
 
-        std::cout << "Sum 1.." << n << ": " << totalSum
-                  << " | Digits: " << digits
-                  << " | Digit Sum: " << digitSum << '\n';
+        cout << "Sum 1.." << n << ": " << totalSum
+            << " | Digits: " << digits
+            << " | Digit Sum: " << digitSum << endl;
     }
 
     return 0;
