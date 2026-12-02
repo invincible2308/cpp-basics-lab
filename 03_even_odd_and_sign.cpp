@@ -1,11 +1,12 @@
 #include <iostream>
 #include <string>
+using namespace std;
 
 int main() {
     int n;
 
-    if (std::cin >> n) {
-        std::string sign;
+    if (cin >> n) {
+        string sign;
         if (n > 0) {
             sign = "Positive";
         } else if (n < 0) {
@@ -14,9 +15,9 @@ int main() {
             sign = "Zero";
         }
 
-        std::string parity = (n % 2 == 0) ? "Even" : "Odd";
+        string parity = (n % 2 == 0) ? "Even" : "Odd";
 
-        std::cout << "Sign: " << sign << " | Parity: " << parity << '\n';
+        cout << "Sign: " << sign << " | Parity: " << parity << '\n';
     }
 
     return 0;
