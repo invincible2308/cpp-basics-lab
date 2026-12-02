@@ -11,7 +11,7 @@
 ## Programs Included
 
 | File | Topic | Description |
-| :--- | :--- | :--- |
+
 | `01_hello_profile.cpp` | Standard Output & Formatting | Reads student roll number (`int`) and target score (`double`), printing a formatted summary line. |
 | `02_rectangle_and_swap.cpp` | Arithmetic, Typecasting & Swapping | Computes rectangle area, perimeter, exact diagonal (`<cmath>`), and swaps dimensions using a temp variable. |
 | `03_even_odd_and_sign.cpp` | Conditional Statements | Classifies an integer as Positive/Negative/Zero and Even/Odd. |
